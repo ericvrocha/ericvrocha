@@ -8,3 +8,4 @@ Hoje trabalho com BI em HTML com apoio de IA, a partir de experiência anterior 
 
 - Portfólio: https://ericvrocha.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/oericrocha
+- Analisador de PBIX (ferramenta aberta no navegador): https://ericvrocha.github.io/Analisador-PBIX/ · código: https://github.com/ericvrocha/Analisador-PBIX
